@@ -7,8 +7,8 @@
 <h3>Integrantes:</h3>
 <ul>
 <li>
-<h4>Miguel Mavila</h4>
-<p>Soy Mavila y soy el puto amo :D</p>
+<h4>Miguel Avila</h4>
+<p>Soy estudiante de séptimo semestre de Ingeniería de Sistemas, soy apasionado por la actividad física, la tecnología y las series.</p>
 </li>
 <li>
 <h4>Enrique Gutierrez</h4>
