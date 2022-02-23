@@ -50,8 +50,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/HVWzPrf/image.png" alt="image" border="0"></a>
 </li>
 <li>
-<h3>Login</h3>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/HVWzPrf/image.png" alt="image" border="0"></a>
-</li>
+<h3>Inicio</h3>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/9VRdN4K/image.png" alt="image" border="0"></a></li>
 </ul>
 </body>
