@@ -1,7 +1,7 @@
 <body>
 
 <h1>Valle Silicona</h1>
-<h1>WheelsPUJ</h1>
+<h2>WheelsPUJ</h2>
 <a href="https://ibb.co/dpZDcD4"><img src="https://i.ibb.co/QH0McMv/Team.jpg" alt="Team" border="0" /></a>
 
 <h3>Integrantes:</h3>
