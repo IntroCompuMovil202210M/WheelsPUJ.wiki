@@ -8,6 +8,7 @@
 <ul>
 <li>
 <h4>Miguel Avila</h4>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Br6XCNn/Mavila.jpg" alt="Mavila" border="0" /></a>
 <p>Soy estudiante de séptimo semestre de Ingeniería de Sistemas, soy apasionado por la actividad física, la tecnología y las series.</p>
 </li>
 <li>
