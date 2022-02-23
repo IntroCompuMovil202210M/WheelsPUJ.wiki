@@ -12,12 +12,12 @@
 </li>
 <li>
 <h4>Enrique Gutierrez</h4>
-<img src="https://ibb.co/WPjCDnV" alt="Enrique Gutierrez" />
-<p>Estudiante de septimo semestre de Ingeniería de Sistemas apasionado por el desarrollo de software</p>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/JygZxn3/Enrique.jpg" alt="Enrique" border="0" /></a>
+<p>Estudiante de septimo semestre de Ingeniería de Sistemas apasionado por el desarrollo de software. Soy un gran programador, un gran ingeniero y espero pronto graduarme</p>
 </li>
 <li>
 <h4>Juan Sebastián Herrera</h4>
-<img src="https://ibb.co/ChxnxDD" alt="Herrerita">
+<a href="https://ibb.co/ChxnxDD"><img src="https://i.ibb.co/SRqKqGG/Whats-App-Image-2022-02-22-at-9-03-29-PM.jpg" alt="Whats-App-Image-2022-02-22-at-9-03-29-PM" border="0" /></a>
 <p>Estudiante de séptimo semestre de Ingeniería de Sistemas. Hoy en día me estoy enfocando en el desarrollo de software frontend y backend para el desarrollo web, sin embargo, también me gusta los temas relacionados a redes y comunicaciones.Mi experiencia en el mundo del desarrollo es básica,pero he elaborado diferentes proyectos en el lenguaje de C,C++,Java,Flutter y Python.</p>
 </li>
 <li>
@@ -26,7 +26,7 @@
 </li>
 <li>
 <h4>Nicolas Bayona<h4>
-<img src="https://ibb.co/L9ZkXJc" alt="Nicolas Bayona" />
+<a href="https://ibb.co/L9ZkXJc"><img src="https://i.ibb.co/p4L0BRM/Nicolas.jpg" alt="Nicolas" border="0" /></a>
 <p>Estudiante de Ingeniería de Sistemas cursando actualmente sexto semestre. Soy un apasionado por las tecnologias cloud. Me gustan mucho los animales, especialmente los perros</p>
 </li>
 <li>
@@ -38,11 +38,15 @@
 </li>
 <li>
 <h3>Pantalla inicial</h3>
-<img src="https://ibb.co/CbscfG8" alt="">
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/PczLdHj/image.png" alt="image" border="0" /></a>
 </li>
 <li>
 <h3>Registro</h3>
-<img src="https://ibb.co/1b6Q6FG" alt="">
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Lv5R5Vd/image.png" alt="image" border="0" /></a>
+</li>
+<li>
+<h3>Registro</h3>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Lv5R5Vd/image.png" alt="image" border="0" /></a>
 </li>
 </ul>
 </body>
