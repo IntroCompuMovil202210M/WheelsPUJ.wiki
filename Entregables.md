@@ -1,4 +1,4 @@
-<li>
+<ul><li>
 <h2>Diagrama de clases</h3>
 <a href="https://ibb.co/hmL6Qjd"><img src="https://i.ibb.co/x7Xk90g/Whats-App-Image-2022-02-01-at-9-49-53-PM.jpg" alt="Whats-App-Image-2022-02-01-at-9-49-53-PM" border="0"></a>
 </li>
