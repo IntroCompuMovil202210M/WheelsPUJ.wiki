@@ -24,7 +24,7 @@
 <li>
 <h4>Jorge Esposito</h4>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/nbXFtJH/Jorge.jpg" alt="Jorge" border="0" /></a>
-<p></p>
+<p>Estudiante de septimo semestre de Ingeniería de Sistemas apasionado por el deporte, las empanadas y pasar un tiempo con mis amigos</p>
 </li>
 <li>
 <h4>Nicolas Bayona<h4>
