@@ -1,7 +1,7 @@
 <ul>
 <li>
 <h2>Diagrama de clases</h2>
-<a href="https://ibb.co/djRsW0t"><img src="https://i.ibb.co/NtMgV6r/Diagrama-Clases-Proyecto.png" alt="Diagrama-Clases-Proyecto" border="0"></a>
+<a href="https://ibb.co/djRsW0t"><img src="https://i.ibb.co/djRsW0t/Diagrama-Clases-Proyecto.png" alt="Diagrama-Clases-Proyecto" border="0"></a>
 </li>
 <li>
 <h2>Historias de uso</h2>
