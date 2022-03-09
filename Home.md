@@ -24,7 +24,7 @@
 <li>
 <h4>Jorge Esposito</h4>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/nbXFtJH/Jorge.jpg" alt="Jorge" border="0" /></a>
-<p>Nací en Venezuela, a los 17 años me mudé a Bogotá para realizar mi carrera universitaria. Actualmente me encuentro cursando 7mo semestre de ingeniería de sistemas. Me gustan los deportes, los animales y lo relacionado al mundo de las Ti, curiosidades sobre mi el tamaño de mi miembro</p>
+<p>Nací en Venezuela, a los 17 años me mudé a Bogotá para realizar mi carrera universitaria. Actualmente me encuentro cursando 7mo semestre de ingeniería de sistemas. Me gustan los deportes, los animales y lo relacionado al mundo de las Ti.</p>
 </li>
 <li>
 <h4>Nicolas Bayona<h4>
