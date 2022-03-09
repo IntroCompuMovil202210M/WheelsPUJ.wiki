@@ -9,7 +9,7 @@
 <li>
 <h4>Miguel Avila</h4>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Br6XCNn/Mavila.jpg" alt="Mavila" border="0" /></a>
-<p>Soy estudiante de séptimo semestre de Ingeniería de Sistemas, soy apasionado por la actividad física, la tecnología y las series.</p>
+<p>Soy estudiante de séptimo semestre de Ingeniería de Sistemas, en mi recorrido académico he trabajado principalmente con Java, C++ y Python, aunque también he realizado proyectos en C, Prolog y Aseembly. Mis pasiones son la actividad física, las series y la tecnología.</p>
 </li>
 <li>
 <h4>Enrique Gutierrez</h4>
