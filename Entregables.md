@@ -5,7 +5,7 @@
 </li>
 <li>
 <h2>Historias de uso</h2>
-<a href="https://ibb.co/BtPVrDC"><img src="https://i.ibb.co/Xb4Z3BC/Screenshot-at-2022-03-07-20-51-19.png" alt="Screenshot-at-2022-03-07-20-51-19" border="0" /></a>
+<a href="https://ibb.co/NFHCfbj"><img src="https://i.ibb.co/b68mYDB/image.png" alt="image" border="0"></a>
 </li>
 <li>
 <h2>Modelado</h2>
