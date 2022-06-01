@@ -5,7 +5,7 @@
 </li>
 <li>
 <h2>Historias de uso</h2>
-<a href="https://ibb.co/KFvfTrx"><img src="https://i.ibb.co/cDnZ4rh/User-Story-Map.png" alt="User-Story-Map" border="0"></a>
+<a href="https://ibb.co/KFvfTrx"><img src="https://i.ibb.co/KFvfTrx/User-Story-Map.png" alt="User-Story-Map" border="0"></a>
 </li>
 <li>
 <h2>Modelado</h2>
